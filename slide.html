@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>GILLI - The Comic Story</title>
+<link rel="icon" href="gilli.jpeg">
+
+<style>
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    font-family:"Gill Sans", "Trebuchet MS", sans-serif;
+}
+
+body{
+    background-image:img2;
+}
+
+
+header{
+    background:red;
+    text-align:center;
+    padding:22px;
+    border-bottom:5px solid #000000;
+}
+
+header h2{
+    color:#fff;
+    font-size:38px;
+    letter-spacing:5px;
+    text-shadow:4px 4px 0 #c91818;
+}
+
+
+nav{
+    background:#f6c445;
+    padding:15px;
+    text-align:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    border-bottom:4px solid #111;
+}
+
+nav a{
+    display:inline-block;
+    text-decoration:none;
+    color:#111;
+    font-size:17px;
+    font-weight:bold;
+    text-transform:uppercase;
+    margin:0 15px;
+    padding:8px 12px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    background:#c91818;
+    color:white;
+    transform:skew(-5deg) scale(1.08);
+}
+
+
+.parallax{
+    height:700px;
+    background-attachment:fixed;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-size:cover;
+    position:relative;
+}
+
+/* DARK COMIC OVERLAY */
+.parallax::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(
+        to bottom,
+        rgba(0,0,0,0.05),
+        rgba(0,0,0,0.45)
+    );
+}
+
+
+.parallax1{
+    background-image:url("gilli.jpeg");
+}
+
+.parallax2{
+    background-image:url("img2.jpeg");
+}
+
+.parallax3{
+    background-image:url("img3.jpeg");
+}
+
+.parallax4{
+    background-image:url("img4.jpeg");
+}
+
+.parallax5{
+    background-image:url("img6.jpeg");
+}
+
+
+.content{
+    max-width:900px;
+    margin:auto;
+    padding:65px 30px;
+    text-align:center;
+    background:#fff7df;
+    border-left:8px solid #111;
+    border-right:8px solid #111;
+}
+
+.content h2{
+    display:inline-block;
+    background:#c91818;
+    color:white;
+    padding:10px 25px;
+    font-size:30px;
+}
+
+.content p{
+    font-size:19px;
+    line-height:1.8;
+    color:#222;
+    font-weight:500;
+    margin-bottom:25px;
+}
+
+
+button{
+    padding:12px 28px;
+    background:#f6c445;
+    color:#111;
+    border:3px solid #111;
+    box-shadow:5px 5px 0 #c91818;
+    font-size:16px;
+    font-weight:bold;
+    text-transform:uppercase;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#c91818;
+    color:white;
+    transform:translate(-4px,-4px);
+    box-shadow:9px 9px 0 #111;
+}
+
+
+.sound{
+    background:#111;
+    color:#f6c445;
+    text-align:center;
+    padding:35px 20px;
+    border-top:5px solid #c91818;
+    border-bottom:5px solid #c91818;
+}
+
+.sound h1{
+    font-size:45px;
+    letter-spacing:5px;
+    text-shadow:4px 4px 0 #c91818;
+    transform:rotate(-2deg);
+}
+
+
+footer{
+    background:#161616;
+    text-align:center;
+    padding:25px;
+    color:#f6c445;
+    font-weight:bold;
+    border-top:5px solid #c91818;
+}
+
+
+@media(max-width:768px){
+
+    header h2{
+        font-size:27px;
+        letter-spacing:2px;
+    }
+
+    nav{
+        display:flex;
+        justify-content:center;
+        flex-wrap:wrap;
+        gap:5px;
+    }
+
+    nav a{
+        margin:0;
+        font-size:13px;
+        padding:6px 8px;
+    }
+
+    .parallax{
+        height:500px;
+        background-attachment:scroll;
+        background-size:cover;
+    }
+
+    .content{
+        width:100%;
+        padding:50px 20px;
+        border-left:4px solid #111;
+        border-right:4px solid #111;
+    }
+
+    .content h2{
+        font-size:23px;
+    }
+
+    .content p{
+        font-size:16px;
+    }
+
+    .sound h1{
+        font-size:28px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+
+<header>
+    <h2> GILLI </h2>
+</header>
+
+
+
+
+
+
+<div class="parallax parallax1" id="one"></div>
+
+<div class="content">
+    <h2>Chapter 01 : The Beginning</h2>
+
+    <p>
+       Ghilli is an action and sports movie about Velu, a talented kabaddi player. His father wants him to focus on his studies and get a good job, but Velu is passionate about playing kabaddi. One day, he travels to Madurai for a kabaddi match, and his life takes an unexpected turn.
+ 
+    </p>
+
+</div>
+
+
+
+
+<div class="parallax parallax2" id="two"></div>
+
+<div class="content">
+    <h2>Chapter 02: Meeting Dhanalakshimi</h2>
+
+    <p>
+       In Madurai, Velu meets Dhanalakshmi, a young woman who is trying to escape from Muthupandi, a powerful and dangerous man. Muthupandi wants to marry her against her wishes. Velu bravely rescues Dhanalakshmi and brings her safely to Chennai.
+
+    </p>
+
+ 
+</div>
+
+
+
+
+
+
+
+<div class="parallax parallax3" id="three"></div>
+
+<div class="content">
+    <h2>Chapter 03 : hiding from Muthupandi</h2>
+
+    <p>
+ Velu hides Dhanalakshmi in his house without telling his family the complete truth. He tries his best to protect her from Muthupandi and his men. Slowly, Velu's family learns about her situation, and they begin to support and care for her.
+
+    </p>
+
+</div>
+
+
+
+
+<div class="parallax parallax4" id="four"></div>
+
+<div class="content">
+    <h2>Chapter 04 :Fighting </h2>
+
+    <p>
+   Muthupandi discovers that Dhanalakshmi is in Chennai and comes searching for her. He creates many problems and threatens Velu and his family. Velu refuses to give up and fights bravely to protect Dhanalakshmi from Muthupandi.
+    </p>
+
+</div>
+
+
+
+<div class="parallax parallax5" id="five"></div>
+
+<div class="content">
+    <h2>Chapter 05 : The End</h2>
+
+    <p>
+In the final chapter, Velu faces Muthupandi and defeats him after an exciting fight. Dhanalakshmi is finally free from Muthupandi's control. Velu proves that courage, determination, and doing the right thing can overcome even the most powerful enemies, bringing the story to a happy ending.
+
+    </p>
+
+
+</div>
+
+
+
+<footer>
+    <p> A Comic Story of Gilli</p>
+</footer>
+
+</body>
+</html>
